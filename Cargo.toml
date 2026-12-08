@@ -5,6 +5,9 @@ edition = "2021"
 description = "Licensing for Rust apps: activate, check offline, re-check, free a seat, find updates."
 license = "MIT"
 readme = "README.md"
+homepage = "https://signetzero.com/docs/sdks/rust-sdk/"
+repository = "https://github.com/signetzero/signet-rust"
+categories = ["authentication", "cryptography"]
 keywords = ["license", "licensing", "tauri", "ed25519"]
 
 [features]
