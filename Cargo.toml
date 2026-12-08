@@ -1,0 +1,20 @@
+[package]
+name = "signet-license"
+version = "1.0.0"
+edition = "2021"
+description = "Licensing for Rust apps: activate, check offline, re-check, free a seat, find updates."
+license = "MIT"
+readme = "README.md"
+keywords = ["license", "licensing", "tauri", "ed25519"]
+
+[features]
+# The built-in HTTPS client. Turn it off (default-features = false) to bring your own
+# through LicenseClient::with_http.
+default = ["ureq"]
+
+[dependencies]
+ed25519-dalek = "2"
+getrandom = "0.3"
+serde_json = "1"
+sha2 = "0.10"
+ureq = { version = "3", optional = true, default-features = false, features = ["rustls"] }
