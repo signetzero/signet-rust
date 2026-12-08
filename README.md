@@ -1,6 +1,6 @@
 # Signet Rust SDK
 
-Licensing for Rust apps: Tauri and other desktop apps, CLI tools, and servers. Activate
+[Signet](https://signetzero.com/) licensing for Rust apps: Tauri and other desktop apps, CLI tools, and servers. Activate
 a key, check it offline whenever you like, re-check it in the background, free the
 seat, and find updates.
 
